@@ -1,0 +1,27 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.display {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 30%;
+  background-color: rgb(180, 174, 174);
+  border: 1px solid black;
+}
+.task button {
+  cursor: pointer;
+  font-size: 1rem;
+  background-color: rgb(237, 12, 12);
+  border: none;
+}
